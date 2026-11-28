@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter for Nivi</title>
+  <meta name="description" content="A quiet letter for Nivi" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f1115;
+      --paper: #161a21;
+      --text: #c8cdd6;
+      --text-soft: #8b93a3;
+      --accent: #a78b9a;
+      --border: #2a303c;
+      --glow: rgba(167, 139, 154, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1.25rem 5rem;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(167, 139, 154, 0.07), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 100%, rgba(80, 90, 120, 0.05), transparent);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 620px;
+      animation: fadeIn 1.4s ease-out both;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2.75rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .heart {
+      font-size: 1.35rem;
+      color: var(--accent);
+      opacity: 0.75;
+      margin-bottom: 0.85rem;
+      letter-spacing: 0.15em;
+    }
+
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      font-size: 2.15rem;
+      letter-spacing: 0.04em;
+      color: #e4e7ed;
+      margin-bottom: 0.4rem;
+    }
+
+    .subtitle {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 400;
+    }
+
+    .letter {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 2.5rem 2.1rem;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35), 0 0 0 1px var(--glow);
+      position: relative;
+    }
+
+    .letter::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      opacity: 0.35;
+    }
+
+    .greeting {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: #d8dde6;
+      margin-bottom: 1.6rem;
+    }
+
+    .body p {
+      margin-bottom: 1.35rem;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+
+    .body p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .emphasis {
+      color: #d4d9e2;
+      font-weight: 400;
+    }
+
+    .closing {
+      margin-top: 2.4rem;
+      padding-top: 1.6rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .closing p {
+      margin-bottom: 0.9rem;
+    }
+
+    .signature {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--accent);
+      margin-top: 1.8rem;
+      text-align: right;
+    }
+
+    footer {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.72rem;
+      color: #5a6270;
+      letter-spacing: 0.08em;
+    }
+
+    /* Subtle hover / selection */
+    ::selection {
+      background: rgba(167, 139, 154, 0.25);
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 540px) {
+      body {
+        padding: 2rem 1rem 4rem;
+      }
+      h1 {
+        font-size: 1.75rem;
+      }
+      .letter {
+        padding: 1.9rem 1.4rem;
+      }
+      .body p {
+        font-size: 0.98rem;
+      }
+    }
+
+    /* Soft fade-in for paragraphs */
+    .body p {
+      animation: softRise 0.9s ease-out both;
+    }
+    .body p:nth-child(1) { animation-delay: 0.15s; }
+    .body p:nth-child(2) { animation-delay: 0.25s; }
+    .body p:nth-child(3) { animation-delay: 0.35s; }
+    .body p:nth-child(4) { animation-delay: 0.45s; }
+    .body p:nth-child(5) { animation-delay: 0.55s; }
+    .body p:nth-child(6) { animation-delay: 0.65s; }
+    .body p:nth-child(7) { animation-delay: 0.75s; }
+    .body p:nth-child(8) { animation-delay: 0.85s; }
+    .body p:nth-child(9) { animation-delay: 0.95s; }
+    .body p:nth-child(10) { animation-delay: 1.05s; }
+    .body p:nth-child(11) { animation-delay: 1.15s; }
+    .body p:nth-child(12) { animation-delay: 1.25s; }
+    .body p:nth-child(13) { animation-delay: 1.35s; }
+    .body p:nth-child(14) { animation-delay: 1.45s; }
+    .body p:nth-child(15) { animation-delay: 1.55s; }
+    .body p:nth-child(16) { animation-delay: 1.65s; }
+    .body p:nth-child(17) { animation-delay: 1.75s; }
+    .body p:nth-child(18) { animation-delay: 1.85s; }
+    .body p:nth-child(19) { animation-delay: 1.95s; }
+    .body p:nth-child(20) { animation-delay: 2.05s; }
+
+    @keyframes softRise {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="heart">♥</div>
+      <h1>A Letter for Nivi</h1>
+      <div class="subtitle">quietly written</div>
+    </header>
+
+    <article class="letter">
+      <div class="greeting">Hey Nivi,</div>
+
+      <div class="body">
+        <p>Pata nahi kaise shuru kru, but I really wanted to make this for you.</p>
+
+        <p>Hum already kaafi baatein kar chuke hai, aur mai whi sab dobara repeat nhi karna chahta. Bss kuch baat hai jo shayad chats mein properly express nahi kr saka.</p>
+
+        <p>I know things aren't okay right now, and honestly, mujhe bhi achha nii lag raha ki hum yaha aagye.</p>
+
+        <p>Mai ye na bolra ki mai perfect hu, cuz I'm not. Mujhe abhi bhi bahut kuch seekhna hai, jo aapke sath rehke krna chahta. How to express myself, how to understand you better, how to make you feel loved, aur kaise chhoti-chhoti cheezo me bhi apni care dikhani hai.</p>
+
+        <p>But Nivi, one thing I want you to know is that I genuinely wanted this with you.</p>
+
+        <p>Aapke saath baat karna, random si cheeze share krna, bina kisi reason ke aapko message krna, aapki awaz sunna... these little things genuinely have become important to me.</p>
+
+        <p>Shayad mujhe kabhi kabhi samajh nahi aata ki apni feelings ko shi trike se kaise express kru. But that doesn't mean I don't feel them.</p>
+
+        <p>I want to be better. Not just bolne ke liye, but actually apne actions me....</p>
+
+        <p>I want to understand you without you having to explain everything a hundred times. I want to listen when something bothers you. I want to make an effort even in the smallest things.</p>
+
+        <p>I don't want to be someone who only knows how to say "I love you". I want to learn how to make you feel it too.</p>
+
+        <p>I know things can't just go back to normal just cuz I've written a letter. And I don't expect you to forget how you feel.</p>
+
+        <p>But agar aapke mn me abhi bhi hamare liye thodi si bhi possibility hai, to I'd really really like another chance.</p>
+
+        <p>I don't want a fresh start where we pretend nothing happened. I want a chance to understand each other better and do things differently.</p>
+
+        <p>I miss you, Nivi. Honestly, bohot..</p>
+
+        <p>I miss our conversations, your presence and just having you as a part of my day.</p>
+
+        <p>Main aapse koi immediate answer expect nhi kr rha. Take your time. Jo bhi aap feel krte ho, I want you to be honest about it. Bss hope krra ki aap smjhoge an ek chance doge meko shi se krneka, Hame shi se krne ka...</p>
+
+        <p>Bas itna chahta hun ki aapko kabhi ye na lage ki you weren't genuinely important to me.</p>
+
+        <p class="emphasis">You were. You are. You will be.</p>
+
+        <p>And if I get another chance, I really want to do better.</p>
+
+        <p>I'm still learning, Nivi. But I genuinely want to learn how to love you better.</p>
+      </div>
+
+      <div class="closing">
+        <p>I'm sorry.</p>
+        <div class="signature">♥</div>
+      </div>
+    </article>
+
+    <footer>
+      made with quiet care
+    </footer>
+  </div>
+</body>
+</html>
